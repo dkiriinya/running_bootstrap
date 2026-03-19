@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html style="height: 100%">
+<head>
+    <title>Idea Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<body style="background: linear-gradient(135deg, #F97794 10%, #623AA2 100%)">
+    <div class="container">
+        <h1 class="text-white text-center p-4">Idea Machine</h1>
+        <form id="idea-form" class="mb-3">
+            <div class="input-group">
+                <input id="idea-input" type="text" class="form-control" placeholder="Share one idea..." />
+                <div class="input-group-append">
+                    <button type="submit" class="btn btn-primary">Create</button>
+                </div>
+            </div>
+        </form>
+        <table class="table table-bordered bg-white">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Idea</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="idea-list"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
